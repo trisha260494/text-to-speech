@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multilingual Speech Services</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🎙️ Multilingual Speech Services</h1>
+        <p class="tagline">
+          Convert text to natural-sounding speech and transcribe speech to text.
+        </p>
+      </header>
+
+      <div class="app-container">
+        <!-- Text to Speech Section -->
+        <div class="card">
+          <h2><span class="icon">🔊</span>Text to Speech</h2>
+
+          <div class="control-group">
+            <label for="ttsText">Enter Text:</label>
+            <textarea
+              id="ttsText"
+              placeholder="Type or paste your text here..."
+            >
+Hello! Welcome to our multilingual speech services.
+</textarea
+            >
+          </div>
+
+          <div class="control-group">
+            <label for="ttsVoice">Select Voice:</label>
+            <select id="ttsVoice">
+              <option value="female">Female (English)</option>
+              <option value="male">Male (English)</option>
+              <option value="female-hindi">Female (Hindi)</option>
+              <option value="male-hindi">Male (Hindi)</option>
+            </select>
+          </div>
+
+          <div class="button-group">
+            <button id="speakBtn" class="btn btn-primary">
+              <span class="icon">▶️</span> Play
+            </button>
+            <button id="stopSpeakBtn" class="btn btn-warning">
+              <span class="icon">⏹️</span> Stop
+            </button>
+          </div>
+
+          <div class="status-message" id="ttsStatus"></div>
+        </div>
+
+        <!-- Speech to Text Section -->
+        <div class="card">
+          <h2><span class="icon">🎤</span>Speech to Text</h2>
+
+          <div class="button-group">
+            <button id="startRecordBtn" class="btn btn-success">
+              <span class="icon">⏺️</span> Start Recording
+            </button>
+            <button id="stopRecordBtn" class="btn btn-warning" disabled>
+              <span class="icon">⏹️</span> Stop Recording
+            </button>
+            <button id="resetTranscriptBtn" class="btn btn-primary">
+              <span class="icon">🔄</span> Reset
+            </button>
+          </div>
+
+          <div class="output-section">
+            <h3>Transcribed Text</h3>
+            <div id="transcription" class="transcription-output">
+              Click "Start Recording" and speak to see the transcribed text
+              here.
+            </div>
+          </div>
+
+          <div class="button-group" style="margin-top: 15px">
+            <button id="copyTextBtn" class="btn btn-primary">
+              <span class="icon">📋</span> Copy Text
+            </button>
+            <button id="downloadTxtBtn" class="btn btn-success">
+              <span class="icon">💾</span> Download txt
+            </button>
+          </div>
+
+          <div class="status-message" id="sttStatus"></div>
+        </div>
+      </div>
+
+      <!-- About Section -->
+      <div class="about-section">
+        <h2>About Our Service</h2>
+        <p>
+          This website provides free text-to-speech and speech-to-text services
+          in multiple languages including English and Hindi. Our goal is to make
+          speech technology accessible to everyone, regardless of language
+          barriers.
+        </p>
+      </div>
+
+      <footer>
+        <p>
+          &copy; <span id="year">2025</span> Aquartia Technologies. All Rights
+          Reserved | Design by
+          <a href="http://www.aquartia.in/"> Aquartia Technologies</a>
+        </p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
